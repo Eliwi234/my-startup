@@ -1,0 +1,20 @@
+# Runtime data: generated on first start, holds the signing secret,
+# the local admin password, MFA secrets and user records.
+web/data/
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local environment
+.env
+.env.*
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
