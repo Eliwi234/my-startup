@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  --navy: #0b1f44;
+  --navy-2: #163067;
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --cyan: #06b6d4;
+  --violet: #8b5cf6;
+  --pink: #e879f9;
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --selected: #eff6ff;
+  --danger: #991b1b;
+  --danger-bg: #fef2f2;
+  --info: #1e3a8a;
+  --info-bg: #eff6ff;
+  --ok: #166534;
+  --ok-bg: #f0fdf4;
+  --warn: #92400e;
+  --warn-bg: #fffbeb;
+  --shadow: 0 18px 50px rgba(11, 31, 68, 0.08);
+  --radius: 22px;
+  font-family: "IBM Plex Sans Arabic", Manrope, "Segoe UI", Tahoma, sans-serif;
+}
+
+* { box-sizing: border-box; }

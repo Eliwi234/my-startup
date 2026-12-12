@@ -1,0 +1,131 @@
+@media (max-width: 900px) {
+  .hero-panel, .login-grid, .features, .course-grid, .grid, .split, .ops, .portals { grid-template-columns: 1fr; }
+  .hero-panel { padding: 28px 22px; }
+  .hero-panel h1, .hero-title, h1 { font-size: 34px; }
+  .visual { padding: 36px 22px; }
+  .pay-card { position: static; }
+  .topbar-inner { padding: 12px 0; align-items: flex-start; flex-wrap: wrap; }
+  .nav { width: 100%; margin-inline-start: 0; justify-content: flex-start; }
+  .wrap { width: min(1120px, calc(100% - 28px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.course .row { gap: 6px; }
+.chip.soft { background: #f1f5f9; color: var(--muted); }
+.course.math .chip:not(.soft) { background: #ecfeff; color: #0e7490; }
+.course.phys .chip:not(.soft) { background: #f5f3ff; color: #6d28d9; }
+.course h2 { margin-top: 6px; }
+.course .meta { color: var(--muted); font-size: 13px; font-weight: 600; }
+.card-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px solid var(--line); margin-top: 4px; }
+.card-foot .price { font-size: 22px; }
+.filter-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.board .filter-bar { justify-content: flex-start; }
+.board .filter-bar input, .board .filter-bar select { width: auto; flex: 1 1 180px; max-width: 280px; }
+.board .filter-bar .btn { flex: 0 0 auto; }
+.board table td small { display: block; color: #475569; margin-top: 4px; }
+.board table .ltr-field { white-space: nowrap; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.filter-chip {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+}
+.filter-chip[aria-current="true"] { background: var(--navy); border-color: var(--navy); color: white; }
+.age-form { display: flex; align-items: center; gap: 8px; }
+.age-form label { margin: 0; white-space: nowrap; }
+.age-form input { width: 88px; min-height: 40px; }
+.course-detail { border-top: 4px solid var(--blue); }
+.course-detail.math { border-top-color: var(--cyan); }
+.course-detail.phys { border-top-color: var(--violet); }
+.course-detail h2 { margin-top: 22px; }
+.meta-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+.meta-item { background: #f8fafc; border-radius: 14px; padding: 12px; }
+.meta-item small { display: block; color: var(--muted); font-size: 12px; }
+.meta-item strong { color: var(--navy); }
+.syllabus, .how { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.syllabus li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.syllabus small { color: var(--muted); }
+.syllabus li.open small { color: var(--ok); font-weight: 700; }
+.num {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--selected);
+  color: var(--blue);
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  font-size: 13px;
+}
+.how { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.how li { background: white; border: 1px solid var(--line); border-radius: 20px; padding: 18px; display: grid; gap: 10px; align-content: start; }
+.pay-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pay-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; background: #f8fafc; }
+.pay-row small { display: block; color: var(--muted); }
+.status { font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.status.submitted { background: var(--warn-bg); color: var(--warn); }
+.status.confirmed { background: var(--ok-bg); color: var(--ok); }
+.status.rejected { background: var(--danger-bg); color: var(--danger); }
+.table-wrap td small, .people small { display: block; color: var(--muted); font-weight: 500; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.row-actions input, .inline-reason { width: 180px; min-height: 40px; }
+.people-tools input, .people-tools select { width: auto; flex: 1 1 180px; max-width: 280px; }
+.transfer-card { margin-bottom: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #f8fafc; }
+.transfer-card p:last-child { margin-bottom: 0; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes fade-out { to { opacity: 0; } }
+#content { animation: rise 380ms ease both; }
+.journey { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 0 0 16px; }
+.jump {
+  display: grid;
+  align-content: center;
+  gap: 3px;
+  min-height: 76px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: white;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid transparent;
+  color: var(--navy);
+  text-decoration: none;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+.jump strong { font-size: 15px; }
+.jump small { color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.45; }
+.jump:hover { transform: translateY(-3px); border-color: #bfdbfe; box-shadow: 0 12px 28px rgba(11, 31, 68, 0.07); }
+.jump.on { border-inline-start-color: var(--role, var(--blue)); background: #f8fbff; }
+.stat, .tool, .panel.block, .subject-tile, .kid-card, .path-card, .lesson-row, .alert {
+  animation: rise 420ms ease both;
+}
+.stat:nth-child(2), .tool:nth-child(2) { animation-delay: 50ms; }
+.stat:nth-child(3), .tool:nth-child(3) { animation-delay: 90ms; }
+.stat:nth-child(4) { animation-delay: 130ms; }
+.subject-tile, .kid-card, .lesson-row, .feature { transition: transform 180ms ease, box-shadow 180ms ease; }
+a.subject-tile:hover, a.kid-card:hover, a.lesson-row:hover, .feature:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(11, 31, 68, 0.08); }
+.alert { animation: rise 280ms ease both; }
+@media (max-width: 900px) {
+  .journey { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 900px) {
+  .meta-grid, .how { grid-template-columns: 1fr 1fr; }
+}
+

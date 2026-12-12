@@ -1,0 +1,68 @@
+.app-body { background: #eef3f9; }
+.app-body.role-student { --role: #2563eb; }
+.app-body.role-parent { --role: #0d9488; }
+.app-body.role-teacher { --role: #7c3aed; }
+.app-body.role-staff { --role: #1d4ed8; }
+.shell {
+  --side-w: 260px;
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: var(--side-w) minmax(0, 1fr);
+}
+.side {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+  width: auto;
+  z-index: 20;
+  background: var(--navy);
+  color: white;
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+}
+.side .brand { color: white; }
+.side .lockup-main { color: white; }
+.side .lockup-sub { color: rgba(255, 255, 255, 0.7); letter-spacing: 0; font-size: 12px; text-transform: none; }
+.side-nav { display: grid; gap: 14px; flex: 1; }
+.side-section { display: grid; gap: 4px; }
+.side-group {
+  margin: 0;
+  padding: 0 12px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.86);
+  text-decoration: none;
+  font-weight: 650;
+}
+.side-link svg { width: 18px; height: 18px; flex: none; }
+.side-link { transition: background 160ms ease, color 160ms ease, padding-inline-start 160ms ease; }
+.side-link[aria-current="page"], .side-link:hover { background: rgba(255, 255, 255, 0.12); color: white; }
+.side-link:hover { padding-inline-start: 16px; }
+.side-link[aria-current="page"] { border-inline-start: 3px solid var(--role, #60a5fa); }
+.side-user { display: flex; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.side-id { display: grid; min-width: 0; }
+.side-id strong, .side-id small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side-id small { color: rgba(255, 255, 255, 0.66); }
+.side .btn.ghost { color: white; border-color: rgba(255, 255, 255, 0.28); background: transparent; }
+.shell-main { padding: 22px 28px 48px; min-width: 0; width: 100%; }
+.shell-main .wrap { width: 100%; margin-inline: 0; }
+.shell-main .page { padding-top: 0; }
+.shell-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; color: var(--muted); font-weight: 700; }
+.shell-top a { color: var(--muted); text-decoration: none; }
+.crumbs strong { color: var(--navy); }
+.created-card { border: 1px solid #bbf7d0; background: #f0fdf4; }
